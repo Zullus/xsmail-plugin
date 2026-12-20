@@ -1,0 +1,543 @@
+/* Ícones */
+.xs-mail-page .dashicons,
+.xs-mail-settings .dashicons {
+	font-size: 18px;
+	width: 18px;
+	height: 18px;
+	margin-right: 4px;
+	vertical-align: text-bottom;
+}
+
+.xs-mail-page h1 .dashicons,
+.xs-mail-settings h1 .dashicons {
+	font-size: 24px;
+	width: 24px;
+	height: 24px;
+	margin-right: 6px;
+	vertical-align: -3px;
+}
+
+/* Abas */
+.xs-mail-tabs {
+	margin-bottom: 8px;
+}
+
+.xs-mail-tabs .nav-tab {
+	display: inline-flex;
+	gap: 6px;
+	align-items: center;
+}
+
+.xs-mail-tabs .nav-tab .dashicons {
+	margin-right: 0;
+}
+
+/* Uma cor por aba (contraste mínimo de 3:1 no fundo da aba ativa e da inativa). */
+.xs-mail-tabs .nav-tab[data-tab="geral"] .dashicons {
+	color: #2271b1;
+}
+
+.xs-mail-tabs .nav-tab[data-tab="smtp"] .dashicons {
+	color: #8f5f00;
+}
+
+.xs-mail-tabs .nav-tab[data-tab="backup"] .dashicons {
+	color: #6d3fc4;
+}
+
+.xs-mail-tabs .nav-tab[data-tab="teste"] .dashicons {
+	color: #b3264a;
+}
+
+.xs-mail-tabs .nav-tab[data-tab="dominio"] .dashicons {
+	color: #00753a;
+}
+
+.xs-mail-tabs .nav-tab[data-tab="ferramentas"] .dashicons {
+	color: #a8480c;
+}
+
+.xs-mail-dot {
+	display: inline-block;
+	width: 8px;
+	height: 8px;
+	margin-left: 2px;
+	border-radius: 50%;
+	background: #00a32a;
+}
+
+.xs-mail-settings .xs-mail-panel h2 {
+	margin-top: 1.5em;
+}
+
+/* Campos */
+.xs-mail-encryption {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px 24px;
+}
+
+.xs-mail-lock {
+	display: inline-block;
+	margin-left: 8px;
+	color: #2271b1;
+	font-size: 12px;
+}
+
+.xs-mail-lock .dashicons {
+	font-size: 14px !important;
+	width: 14px !important;
+	height: 14px !important;
+	margin-right: 2px;
+	vertical-align: -2px;
+}
+
+.xs-mail-muted {
+	color: #8c8f94;
+}
+
+.xs-mail-badge {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 10px;
+	background: #f0f0f1;
+	color: #646970;
+	font-size: 12px;
+}
+
+.xs-mail-badge.is-active {
+	background: #f0f6fc;
+	color: #2271b1;
+}
+
+.xs-mail-badge .dashicons {
+	font-size: 14px;
+	width: 14px;
+	height: 14px;
+	margin-right: 2px;
+	vertical-align: -2px;
+}
+
+/* Botões com ícone: o WordPress dá line-height ~1.9 aos dashicons dentro de .button. */
+.xs-mail-button-icon {
+	display: inline-flex !important;
+	gap: 6px;
+	align-items: center;
+}
+
+.wp-core-ui .button.xs-mail-button-icon .dashicons {
+	margin: 0;
+	line-height: 16px;
+	font-size: 16px;
+	width: 16px;
+	height: 16px;
+	vertical-align: middle;
+}
+
+/* Teste */
+.xs-mail-summary {
+	margin: 0;
+}
+
+.xs-mail-test-result {
+	max-width: 960px;
+	margin-top: 12px;
+}
+
+.xs-mail-test-notice .xs-mail-test-clear {
+	margin-bottom: 4px;
+}
+
+.xs-mail-test-result h3 .dashicons {
+	color: #dba617;
+}
+
+.xs-mail-test-hints ul {
+	margin-left: 1.5em;
+	list-style: disc;
+}
+
+.xs-mail-test-debug summary {
+	cursor: pointer;
+	font-weight: 600;
+	margin: 12px 0 6px;
+}
+
+.xs-mail-pre,
+.xs-mail-cli {
+	max-width: 960px;
+	max-height: 480px;
+	overflow: auto;
+	padding: 12px;
+	background: #1d2327;
+	color: #f0f0f1;
+	font-size: 12px;
+	line-height: 1.6;
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+}
+
+.xs-mail-constants {
+	max-width: 760px;
+}
+
+.xs-mail-import-form,
+.xs-mail-import-undo {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	margin: 12px 0 24px;
+}
+
+/* Log */
+.xs-mail-status {
+	display: inline-flex;
+	gap: 4px;
+	align-items: center;
+	white-space: nowrap;
+}
+
+.xs-mail-status.is-sent {
+	color: #00a32a;
+}
+
+.xs-mail-status.is-failed {
+	color: #b32d2e;
+}
+
+.xs-mail-status.is-pending {
+	color: #996800;
+}
+
+.xs-mail-row-error {
+	max-width: 560px;
+	color: #b32d2e;
+	overflow-wrap: anywhere;
+}
+
+.xs-mail-page .wp-list-table .column-status {
+	width: 110px;
+}
+
+.xs-mail-page .wp-list-table .column-source {
+	width: 180px;
+}
+
+.xs-mail-page .wp-list-table .column-date {
+	width: 150px;
+}
+
+.xs-mail-dates {
+	display: flex;
+	gap: 6px;
+	align-items: center;
+}
+
+.xs-mail-dates .button-link {
+	margin-left: 4px;
+}
+
+/* Detalhes */
+.xs-mail-detail {
+	max-width: 960px;
+}
+
+.xs-mail-meta th {
+	width: 140px;
+	font-weight: 600;
+}
+
+.xs-mail-meta td {
+	overflow-wrap: anywhere;
+}
+
+.xs-mail-error {
+	margin: 16px 0 !important;
+}
+
+.xs-mail-error .dashicons {
+	color: #b32d2e;
+}
+
+.xs-mail-actions {
+	display: flex;
+	gap: 8px;
+	margin: 16px 0;
+}
+
+.xs-mail-preview {
+	display: block;
+	width: 100%;
+	height: 520px;
+	border: 1px solid #dcdcde;
+	background: #fff;
+}
+
+.xs-mail-detail details summary {
+	cursor: pointer;
+	margin: 8px 0;
+}
+
+.xs-mail-intro {
+	max-width: 800px;
+	margin: 12px 0;
+	padding: 4px 12px;
+	border-left: 4px solid #2271b1;
+	background: #f0f6fc;
+}
+
+.xs-mail-via-backup {
+	color: #996800;
+}
+
+/* Domínio (SPF, DKIM, DMARC) */
+.xs-mail-dns-result {
+	max-width: 960px;
+}
+
+.xs-mail-dns-account + .xs-mail-dns-account {
+	margin-top: 28px;
+}
+
+.xs-mail-dns-card {
+	margin: 12px 0;
+	padding: 4px 16px 8px;
+	border: 1px solid #dcdcde;
+	border-left-width: 4px;
+	background: #fff;
+}
+
+.xs-mail-dns-card.is-ok {
+	border-left-color: #00a32a;
+}
+
+.xs-mail-dns-card.is-warning {
+	border-left-color: #dba617;
+}
+
+.xs-mail-dns-card.is-error {
+	border-left-color: #d63638;
+}
+
+.xs-mail-dns-card h4 {
+	display: flex;
+	gap: 6px;
+	align-items: center;
+	margin: 10px 0 6px;
+	font-size: 14px;
+}
+
+.xs-mail-dns-card.is-ok h4 .dashicons {
+	color: #00a32a;
+}
+
+.xs-mail-dns-card.is-warning h4 .dashicons {
+	color: #dba617;
+}
+
+.xs-mail-dns-card.is-error h4 .dashicons {
+	color: #d63638;
+}
+
+.xs-mail-dns-title {
+	font-weight: 400;
+}
+
+.xs-mail-dns-badge {
+	margin-left: auto;
+	padding: 1px 8px;
+	border-radius: 10px;
+	background: #f0f0f1;
+	color: #50575e;
+	font-size: 12px;
+	font-weight: 400;
+}
+
+.xs-mail-dns-record {
+	margin: 6px 0;
+	padding: 8px;
+	background: #f6f7f7;
+	font-size: 12px;
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+}
+
+.xs-mail-dns-details,
+.xs-mail-dns-fix {
+	margin: 4px 0 8px 1.5em;
+	list-style: disc;
+}
+
+.xs-mail-dns-fix-title {
+	margin: 8px 0 0;
+	font-weight: 600;
+}
+
+.xs-mail-inline-result {
+	display: inline-block;
+	max-width: 640px;
+	margin-left: 8px;
+	vertical-align: middle;
+}
+
+.xs-mail-inline-result.is-ok {
+	color: #00a32a;
+}
+
+.xs-mail-inline-result.is-error {
+	color: #d63638;
+}
+
+/* ---------- Provedores ---------- */
+.xs-mail-providers {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+	gap: 8px;
+	max-width: 820px;
+	margin-bottom: 6px;
+}
+.xs-mail-provider {
+	position: relative;
+	display: block;
+	cursor: pointer;
+}
+.xs-mail-provider input[type="radio"] {
+	position: absolute;
+	opacity: 0;
+	inset: 0;
+	margin: 0;
+}
+.xs-mail-provider-card {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 2px;
+	height: 100%;
+	box-sizing: border-box;
+	padding: 10px 12px;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	background: #fff;
+	transition: border-color .1s, box-shadow .1s;
+}
+/* Ícone branco num quadrado colorido. Cores e ícones próprios, não os logotipos das marcas. */
+.xs-mail-settings .xs-mail-provider-card .dashicons {
+	width: 30px;
+	height: 30px;
+	margin: 0 0 6px;
+	border-radius: 6px;
+	background: #50575e;
+	color: #fff;
+	font-size: 18px;
+	line-height: 30px;
+	text-align: center;
+}
+.xs-mail-settings .xs-mail-provider-card .xs-mail-provider-smtp {
+	background: #50575e;
+}
+.xs-mail-settings .xs-mail-provider-card .xs-mail-provider-gmail {
+	background: #d93025;
+}
+.xs-mail-settings .xs-mail-provider-card .xs-mail-provider-outlook {
+	background: #1a6fc4;
+}
+.xs-mail-settings .xs-mail-provider-card .xs-mail-provider-zoho {
+	background: #a86200;
+}
+.xs-mail-settings .xs-mail-provider-card .xs-mail-provider-ses {
+	background: #c2570c;
+}
+.xs-mail-settings .xs-mail-provider-card .xs-mail-provider-sendgrid {
+	background: #0b7a9e;
+}
+.xs-mail-settings .xs-mail-provider-card .xs-mail-provider-mailgun {
+	background: #b3264a;
+}
+.xs-mail-settings .xs-mail-provider-card .xs-mail-provider-brevo {
+	background: #0a7d52;
+}
+.xs-mail-settings .xs-mail-provider-card .xs-mail-provider-postmark {
+	background: #8a6d00;
+}
+.xs-mail-settings .xs-mail-provider-card .xs-mail-provider-resend {
+	background: #6d3fc4;
+}
+.xs-mail-provider-card small {
+	color: #646970;
+}
+.xs-mail-provider:hover .xs-mail-provider-card {
+	border-color: #8c8f94;
+}
+.xs-mail-provider input:focus-visible + .xs-mail-provider-card {
+	box-shadow: 0 0 0 2px #2271b1;
+}
+.xs-mail-provider input:checked + .xs-mail-provider-card,
+.xs-mail-provider.is-selected .xs-mail-provider-card {
+	border-color: #2271b1;
+	box-shadow: 0 0 0 1px #2271b1;
+	background: #f0f6fc;
+}
+.xs-mail-provider input:disabled + .xs-mail-provider-card {
+	opacity: .6;
+	cursor: not-allowed;
+}
+.xs-mail-mode label,
+.xs-mail-zoho-mode label {
+	display: inline-block;
+	margin-top: 4px;
+}
+.xs-mail-mode .description {
+	margin: 0 0 8px 24px;
+}
+.xs-mail-zoho-mode {
+	margin-top: 10px;
+}
+.xs-mail-shortcut {
+	vertical-align: middle;
+	margin-left: 4px;
+}
+.xs-mail-help {
+	max-width: 760px;
+}
+.xs-mail-help ol,
+.xs-mail-steps ol {
+	margin: 6px 0 8px 20px;
+}
+.xs-mail-help li,
+.xs-mail-steps li {
+	margin-bottom: 6px;
+	line-height: 1.5;
+}
+.xs-mail-steps {
+	max-width: 760px;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	background: #fff;
+	padding: 8px 14px;
+}
+.xs-mail-steps summary {
+	cursor: pointer;
+	font-weight: 600;
+}
+.xs-mail-steps[open] summary {
+	margin-bottom: 6px;
+}
+.xs-mail-steps code,
+.xs-mail-help code {
+	word-break: break-all;
+}
+.xs-mail-copy-source {
+	max-width: 520px;
+}
+.xs-mail-oauth-ok {
+	color: #008a20;
+	font-weight: 600;
+}
+.xs-mail-oauth-error {
+	color: #b32d2e;
+}
+.xs-mail-oauth-ok .dashicons,
+.xs-mail-oauth-error .dashicons {
+	margin-right: 4px;
+}

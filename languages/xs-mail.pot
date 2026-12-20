@@ -1,0 +1,2315 @@
+# Copyright (C) 2026 Edson Santos
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: XS Mail 0.7.0\n"
+"Report-Msgid-Bugs-To: https://github.com/Zullus/xsmail-plugin/issues\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-19T16:59:30+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: xs-mail\n"
+
+#. Plugin Name of the plugin
+#: xs-mail.php
+msgid "XS Mail"
+msgstr ""
+
+#. Description of the plugin
+#: xs-mail.php
+msgid "Envia os e-mails do WordPress por SMTP, com remetente fixo, e-mail de teste com diagnóstico e log de envios."
+msgstr ""
+
+#. Author of the plugin
+#: xs-mail.php
+msgid "Edson Santos"
+msgstr ""
+
+#: src/Admin/LogPage.php:64
+#: src/Admin/LogPage.php:65
+msgid "E-mails"
+msgstr ""
+
+#: src/Admin/LogPage.php:74
+#: src/Admin/LogPage.php:154
+#: src/Admin/SettingsPage.php:229
+#: src/Admin/SettingsPage.php:300
+msgid "Log de e-mails"
+msgstr ""
+
+#: src/Admin/LogPage.php:75
+msgid "Log"
+msgstr ""
+
+#. translators: %d: quantidade
+#: src/Admin/LogPage.php:117
+#, php-format
+msgid "%d registro excluído."
+msgid_plural "%d registros excluídos."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: enviados, 2: falhas
+#: src/Admin/LogPage.php:124
+#, php-format
+msgid "Reenvio: %1$d enviado(s), %2$d com falha."
+msgstr ""
+
+#: src/Admin/LogPage.php:155
+#: src/Admin/SettingsPage.php:55
+#: src/Admin/SettingsPage.php:87
+msgid "Configurações"
+msgstr ""
+
+#: src/Admin/LogPage.php:159
+msgid "O log está desligado: novos e-mails não são registrados. Ative em Configurações → Geral."
+msgstr ""
+
+#: src/Admin/LogPage.php:171
+msgid "Buscar"
+msgstr ""
+
+#: src/Admin/LogPage.php:182
+msgid "Detalhes do e-mail"
+msgstr ""
+
+#: src/Admin/LogPage.php:183
+msgid "Voltar ao log"
+msgstr ""
+
+#: src/Admin/LogPage.php:187
+msgid "Registro não encontrado (talvez já tenha sido excluído)."
+msgstr ""
+
+#: src/Admin/LogPage.php:201
+#: src/Admin/LogTable.php:72
+#: src/Admin/SettingsPage.php:962
+msgid "Situação"
+msgstr ""
+
+#: src/Admin/LogPage.php:202
+#: src/Admin/LogTable.php:76
+msgid "Data"
+msgstr ""
+
+#: src/Admin/LogPage.php:203
+#: src/Admin/LogTable.php:73
+msgid "Assunto"
+msgstr ""
+
+#: src/Admin/LogPage.php:204
+#: src/Admin/LogTable.php:74
+msgid "Para"
+msgstr ""
+
+#: src/Admin/LogPage.php:206
+msgid "Cópia (Cc)"
+msgstr ""
+
+#: src/Admin/LogPage.php:209
+msgid "Cópia oculta (Cco)"
+msgstr ""
+
+#: src/Admin/LogPage.php:211
+#: src/Admin/LogTable.php:158
+msgid "De"
+msgstr ""
+
+#: src/Admin/LogPage.php:213
+#: src/Admin/SettingsPage.php:1156
+#: src/Admin/SettingsPage.php:1158
+#: src/Admin/SettingsPage.php:1165
+msgid "Transporte"
+msgstr ""
+
+#: src/Admin/LogPage.php:217
+msgid "conta de backup"
+msgstr ""
+
+#: src/Admin/LogPage.php:219
+msgid "conta principal"
+msgstr ""
+
+#: src/Admin/LogPage.php:223
+#: src/Admin/LogTable.php:75
+msgid "Origem"
+msgstr ""
+
+#: src/Admin/LogPage.php:225
+#: src/Admin/SettingsPage.php:553
+#: src/Admin/SettingsPage.php:1194
+msgid "Usuário"
+msgstr ""
+
+#: src/Admin/LogPage.php:228
+msgid "Reenvio de"
+msgstr ""
+
+#: src/Admin/LogPage.php:232
+msgid "Anexos"
+msgstr ""
+
+#: src/Admin/LogPage.php:238
+msgid "(arquivo não existe mais)"
+msgstr ""
+
+#: src/Admin/LogPage.php:249
+msgid "A conta principal falhou e o e-mail saiu pela conta de backup."
+msgstr ""
+
+#: src/Admin/LogPage.php:252
+#: src/Alerts.php:321
+msgid "Erro:"
+msgstr ""
+
+#: src/Admin/LogPage.php:257
+#: src/Admin/LogTable.php:84
+#: src/Admin/LogTable.php:200
+msgid "Reenviar"
+msgstr ""
+
+#: src/Admin/LogPage.php:259
+#: src/Admin/LogTable.php:205
+msgid "Excluir este registro do log?"
+msgstr ""
+
+#: src/Admin/LogPage.php:259
+#: src/Admin/LogTable.php:85
+#: src/Admin/LogTable.php:206
+msgid "Excluir"
+msgstr ""
+
+#: src/Admin/LogPage.php:262
+msgid "Mensagem"
+msgstr ""
+
+#: src/Admin/LogPage.php:264
+msgid "O conteúdo não foi guardado (opção \"Guardar o conteúdo dos e-mails\" desligada quando ele foi enviado)."
+msgstr ""
+
+#: src/Admin/LogPage.php:270
+msgid "Prévia da mensagem"
+msgstr ""
+
+#: src/Admin/LogPage.php:272
+msgid "Código HTML"
+msgstr ""
+
+#: src/Admin/LogPage.php:279
+msgid "Cabeçalhos"
+msgstr ""
+
+#: src/Admin/LogPage.php:283
+msgid "Nenhum cabeçalho extra."
+msgstr ""
+
+#: src/Admin/LogPage.php:294
+#: src/Admin/LogPage.php:314
+#: src/Admin/SettingsPage.php:1104
+#: src/Admin/SettingsPage.php:1141
+#: src/OAuth.php:341
+msgid "Sem permissão."
+msgstr ""
+
+#: src/Admin/LogPage.php:299
+msgid "E-mail reenviado."
+msgstr ""
+
+#. translators: %s: erro
+#: src/Admin/LogPage.php:302
+#, php-format
+msgid "O reenvio falhou: %s"
+msgstr ""
+
+#: src/Admin/LogPage.php:318
+msgid "Registro excluído."
+msgstr ""
+
+#: src/Admin/LogPage.php:335
+msgid "registro não encontrado."
+msgstr ""
+
+#: src/Admin/LogPage.php:338
+msgid "o conteúdo deste e-mail não foi guardado."
+msgstr ""
+
+#: src/Admin/LogPage.php:357
+msgid "erro desconhecido."
+msgstr ""
+
+#: src/Admin/LogTable.php:30
+msgid "Enviado"
+msgstr ""
+
+#: src/Admin/LogTable.php:31
+msgid "Falhou"
+msgstr ""
+
+#: src/Admin/LogTable.php:32
+#: src/Admin/LogTable.php:130
+msgid "Em envio"
+msgstr ""
+
+#: src/Admin/LogTable.php:52
+msgid "mail() do PHP"
+msgstr ""
+
+#: src/Admin/LogTable.php:118
+msgid "Nenhum e-mail encontrado."
+msgstr ""
+
+#: src/Admin/LogTable.php:127
+msgid "Todos"
+msgstr ""
+
+#: src/Admin/LogTable.php:128
+msgid "Enviados"
+msgstr ""
+
+#: src/Admin/LogTable.php:129
+msgid "Falhas"
+msgstr ""
+
+#: src/Admin/LogTable.php:160
+msgid "até"
+msgstr ""
+
+#: src/Admin/LogTable.php:162
+msgid "Filtrar"
+msgstr ""
+
+#: src/Admin/LogTable.php:164
+msgid "Limpar filtros"
+msgstr ""
+
+#: src/Admin/LogTable.php:176
+msgid "Selecionar"
+msgstr ""
+
+#: src/Admin/LogTable.php:190
+msgid "(sem assunto)"
+msgstr ""
+
+#: src/Admin/LogTable.php:197
+msgid "Ver detalhes"
+msgstr ""
+
+#: src/Admin/LogTable.php:216
+#: src/Alerts.php:316
+msgid "Cc:"
+msgstr ""
+
+#: src/Admin/LogTable.php:216
+#: src/Alerts.php:319
+msgid "Cco:"
+msgstr ""
+
+#. translators: %d: quantidade
+#: src/Admin/LogTable.php:232
+#, php-format
+msgid "+%d"
+msgstr ""
+
+#: src/Admin/LogTable.php:244
+msgid "pela conta de backup"
+msgstr ""
+
+#. translators: %d: id do registro original
+#: src/Admin/LogTable.php:248
+#, php-format
+msgid "reenvio de #%d"
+msgstr ""
+
+#. translators: %s: tempo
+#: src/Admin/LogTable.php:260
+#, php-format
+msgid "há %s"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:54
+#: src/Admin/SettingsPage.php:228
+msgid "Configurações de e-mail"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:122
+msgid "O e-mail do remetente da conta de backup não é válido e foi descartado."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:127
+msgid "O e-mail do remetente não é válido e foi descartado."
+msgstr ""
+
+#. translators: %s: nome da conta
+#: src/Admin/SettingsPage.php:185
+#, php-format
+msgid "%s: o Client ID não pode ser um e-mail e foi descartado. Use o código criado no Google Cloud ou no Microsoft Entra. Se você tem uma senha de app do Gmail, escolha o método \"SMTP com senha de app\"."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:186
+#: src/Admin/SettingsPage.php:221
+#: src/Admin/SettingsPage.php:1077
+#: src/Admin/SettingsPage.php:1167
+msgid "Backup"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:186
+#: src/Admin/SettingsPage.php:220
+#: src/Admin/SettingsPage.php:1076
+#: src/DnsCheck.php:69
+msgid "Conta principal"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:219
+msgid "Geral"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:222
+msgid "Teste"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:223
+msgid "Domínio"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:224
+msgid "Ferramentas"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:239
+msgid "Encontramos a configuração do WP Mail SMTP neste site."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:240
+msgid "Importar em Ferramentas"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:244
+msgid "Seções"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:249
+msgid "ativado"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:273
+#: src/Admin/SettingsPage.php:1171
+msgid "Remetente"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:276
+#: src/Admin/SettingsPage.php:378
+#: src/Admin/SettingsPage.php:1196
+msgid "E-mail do remetente"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:279
+msgid "Forçar: usar este e-mail em todos os envios, mesmo quando outro plugin define outro remetente"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:280
+msgid "Sem \"Forçar\", só substitui o remetente padrão do WordPress (wordpress@…). Com SMTP autenticado, a maioria dos provedores exige um endereço da própria conta ou domínio."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:284
+#: src/Admin/SettingsPage.php:385
+#: src/Admin/SettingsPage.php:1197
+msgid "Nome do remetente"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:287
+msgid "Forçar: usar este nome em todos os envios"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:288
+msgid "Sem \"Forçar\", só substitui o nome padrão \"WordPress\"."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:292
+msgid "Return-Path"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:294
+msgid "Usar o e-mail do remetente como Return-Path"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:295
+msgid "Mensagens devolvidas (endereço inexistente, caixa cheia) voltam para o remetente em vez do usuário do servidor. Alguns provedores SMTP ignoram e usam o próprio."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:303
+msgid "Registro"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:305
+msgid "Registrar todos os e-mails enviados pelo site"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:306
+msgid "Guardar o conteúdo dos e-mails (necessário para ver a mensagem e reenviar)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:307
+msgid "O conteúdo pode incluir dados pessoais e links de redefinição de senha. Desmarcado, o log guarda só destinatários, assunto, cabeçalhos e o resultado."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:311
+msgid "Retenção"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:314
+msgid "dias"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:315
+msgid "Registros mais antigos são apagados uma vez por dia. 0 = guardar para sempre."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:320
+msgid "Alertas de falha"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:323
+msgid "Por e-mail"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:325
+msgid "Enviar e-mail quando um envio falhar"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:327
+#: src/Alerts.php:313
+msgid "Para:"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:330
+msgid "Vários e-mails separados por vírgula. Vazio = e-mail do administrador. O alerta sai pela conta principal, depois pela de backup e, se as duas falharem, pela função mail() do PHP — que muitas hospedagens bloqueiam. Para não depender do e-mail, use também o webhook."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:334
+msgid "Por webhook"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:337
+msgid "Opcional. URL de \"Incoming Webhook\" do Slack, Discord ou Google Chat, ou de uma automação (n8n, Make, Zapier). Recebe um POST em JSON com \"text\"/\"content\" e a lista de falhas. Não depende do SMTP."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:341
+msgid "Frequência"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:343
+msgid "No máximo um alerta a cada"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:345
+msgid "minutos"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:346
+msgid "As falhas do intervalo se acumulam e chegam juntas no próximo alerta. Também há um contador de falhas novas no menu \"E-mails\"."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:350
+#: src/DnsCheck.php:71
+msgid "Conta de backup"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:351
+msgid "Avisar também quando a conta principal falhar e o backup assumir o envio"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:356
+msgid "Enviar alerta de teste"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:359
+msgid "Usa a configuração salva: salve as alterações antes de testar."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:370
+msgid "Uma segunda conta SMTP, usada automaticamente quando o envio pela conta principal falha (servidor fora do ar, senha trocada, limite de envio atingido…). O e-mail sai normalmente e o log mostra que ele foi enviado pelo backup e qual foi o erro da principal."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:375
+msgid "Remetente da conta de backup"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:381
+msgid "Vazio = o mesmo remetente da conta principal. Preencha quando a conta de backup só aceitar enviar com o próprio endereço (ex.: outro provedor ou domínio)."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:388
+msgid "Vazio = o mesmo nome da conta principal."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:432
+msgid "Ativar"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:435
+msgid "Usar esta conta quando o envio pela principal falhar"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:437
+msgid "Enviar os e-mails do WordPress por esta conta"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:438
+msgid "Desmarcado, o WordPress usa a função mail() do PHP (o remetente e o log continuam valendo)."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:443
+msgid "Provedor"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:446
+msgid "Provedor de envio"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:453
+msgid "API"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:453
+msgid "OAuth ou SMTP"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:467
+msgid "Método"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:470
+msgid "Método de conexão"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:472
+msgid "OAuth — conectar com a conta (recomendado)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:473
+msgid "Sem guardar senha. Envia pela API do Gmail ou pelo Microsoft Graph. Precisa criar um app gratuito no Google Cloud ou no Microsoft Entra (passo a passo abaixo)."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:474
+msgid "SMTP com senha de app"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:475
+msgid "Mais simples, mas depende de o provedor ainda aceitar senha por SMTP na sua conta."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:483
+msgid "Região da conta"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:486
+msgid "A do endereço em que você entra no Zoho Mail (mail.zoho.com, mail.zoho.eu…)."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:488
+msgid "Tipo de conta Zoho"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:490
+msgid "Conta de organização (domínio próprio) — smtppro.zoho…"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:491
+msgid "Conta pessoal (@zohomail.com) — smtp.zoho…"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:498
+msgid "Servidor"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:504
+msgid "Usuário: o endereço Gmail completo. Senha: uma senha de app de 16 letras, não a senha da conta:"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:506
+msgid "Ative a verificação em duas etapas da conta Google."
+msgstr ""
+
+#. translators: %s: link
+#: src/Admin/SettingsPage.php:507
+#, php-format
+msgid "Abra %s, dê um nome (ex.: \"Site\") e clique em Criar."
+msgstr ""
+
+#. translators: %s: link
+#: src/Admin/SettingsPage.php:508
+msgid "Copie a senha gerada (sem espaços) para o campo Senha abaixo."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:510
+msgid "No Google Workspace, o administrador pode ter bloqueado senhas de app: nesse caso use OAuth. Limite do Gmail: cerca de 500 destinatários por dia (Workspace: 2.000)."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:513
+msgid "Usuário: o e-mail completo da caixa. Funciona só no Microsoft 365 corporativo com \"SMTP autenticado\" ligado na caixa (Centro de administração → Usuários → E-mail → Gerenciar aplicativos de e-mail)."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:514
+msgid "Contas pessoais (Outlook.com, Hotmail, Live) não aceitam mais senha por SMTP, e a Microsoft está desligando a autenticação básica do SMTP no 365 (desativada por padrão a partir do fim de 2026). Prefira OAuth."
+msgstr ""
+
+#. translators: %s: link
+#: src/Admin/SettingsPage.php:517
+#, php-format
+msgid "Usuário: o e-mail completo. Se a conta tem verificação em dois fatores, gere uma senha específica de app em %s → Segurança → Senhas específicas de app. O SMTP precisa estar habilitado em Configurações → Contas de e-mail."
+msgstr ""
+
+#. translators: %s: link
+#: src/Admin/SettingsPage.php:518
+msgid "O Zoho só envia com o endereço da própria conta (ou um alias dela) como remetente."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:525
+#: src/Admin/SettingsPage.php:1189
+msgid "Servidor (host)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:528
+msgid "Preencher com um provedor conhecido"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:529
+msgid "Preencher com…"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:537
+#: src/Admin/SettingsPage.php:1159
+#: src/Admin/SettingsPage.php:1300
+msgid "Criptografia"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:540
+msgid "TLS (STARTTLS) costuma usar a porta 587; SSL, a 465. Prefira TLS quando o provedor oferecer as duas."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:541
+msgid "TLS automático: usar STARTTLS se o servidor oferecer, mesmo com \"Nenhuma\""
+msgstr ""
+
+#: src/Admin/SettingsPage.php:545
+#: src/Admin/SettingsPage.php:1190
+msgid "Porta"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:549
+#: src/Admin/SettingsPage.php:1160
+#: src/Admin/SettingsPage.php:1193
+msgid "Autenticação"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:550
+msgid "O servidor exige usuário e senha"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:557
+#: src/Admin/SettingsPage.php:1195
+msgid "Senha"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:563
+msgid "Access key ID"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:569
+msgid "Secret access key"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:570
+msgid "Server API token"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:571
+msgid "Chave da API"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:577
+#: src/Admin/SettingsPage.php:588
+msgid "Região"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:581
+msgid "Domínio de envio"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:584
+msgid "O domínio cadastrado em Sending → Domains no Mailgun."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:590
+msgid "Estados Unidos (api.mailgun.net)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:590
+msgid "Europa (api.eu.mailgun.net)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:591
+msgid "A região em que o domínio foi criado no Mailgun."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:595
+msgid "Como configurar"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:601
+msgid "URI de redirecionamento"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:604
+msgid "Copiar"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:605
+msgid "Cadastre exatamente este endereço no app do Google Cloud ou do Microsoft Entra."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:607
+msgid "O Google e a Microsoft exigem HTTPS (exceto em localhost): ative o SSL do site antes."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:613
+msgid "Client ID"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:617
+msgid "Isto parece um e-mail. O Client ID é um código criado no Google Cloud ou no Microsoft Entra (passo a passo abaixo), não o endereço da conta."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:619
+msgid "Tem uma senha de app do Google? Ela vai no outro método."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:620
+msgid "Usar SMTP com senha de app"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:626
+msgid "Client secret"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:630
+msgid "Tenant (diretório)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:633
+msgid "\"common\" para apps que aceitam qualquer conta (pessoal e corporativa). Se o app for \"somente este diretório\", cole o ID do diretório (locatário)."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:637
+msgid "Conta conectada"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:641
+#: src/Admin/SettingsPage.php:645
+msgid "Passo a passo"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:650
+msgid "Conexão"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:652
+msgid "Testar conexão"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:654
+msgid "Conecta e autentica com os valores acima, mesmo antes de salvar, sem enviar e-mail. Senha em branco usa a senha salva."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:655
+msgid "Confere a chave na API do provedor, mesmo antes de salvar, sem enviar e-mail. Chave em branco usa a salva."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:656
+msgid "Renova o acesso da conta conectada, sem enviar e-mail."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:671
+msgid "Conectar com a Microsoft"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:671
+msgid "Conectar com o Google"
+msgstr ""
+
+#. translators: 1: e-mail, 2: data
+#: src/Admin/SettingsPage.php:677
+#, php-format
+msgid "Conectado como %1$s desde %2$s."
+msgstr ""
+
+#. translators: %s: erro
+#: src/Admin/SettingsPage.php:681
+#, php-format
+msgid "Falha ao renovar o acesso: %s. Conecte de novo."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:684
+msgid "O Client ID mudou desde a última conexão: conecte de novo."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:686
+msgid "Nenhuma conta conectada."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:690
+msgid "Preencha o Client ID e o Client secret e clique em \"Salvar alterações\": o botão de conectar aparece depois."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:697
+msgid "Conectar outra conta"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:703
+msgid "Desconectar esta conta? Os e-mails deixam de sair por ela até conectar de novo."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:705
+msgid "Desconectar"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:710
+msgid "Os e-mails saem pela caixa conectada (e ficam em Itens Enviados), com o endereço dela como remetente."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:711
+msgid "Os e-mails saem pela conta conectada. O remetente precisa ser o endereço dela ou um alias configurado no Gmail (\"Enviar e-mail como\"); senão o Gmail troca pelo da conta."
+msgstr ""
+
+#. translators: %s: link
+#: src/Admin/SettingsPage.php:727
+#, php-format
+msgid "Acesse %s e crie um projeto (ex.: \"E-mails do site\") ou escolha um existente."
+msgstr ""
+
+#. translators: %s: link
+#: src/Admin/SettingsPage.php:729
+#, php-format
+msgid "Ative a <strong>Gmail API</strong>: %s → Ativar."
+msgstr ""
+
+#. translators: %s: link
+#: src/Admin/SettingsPage.php:731
+#, php-format
+msgid "Configure a tela de consentimento em %s: nome do app, e-mail de suporte e público. Use <strong>Interno</strong> se for Google Workspace (só contas da empresa) ou <strong>Externo</strong> para Gmail comum."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:732
+msgid "Com público Externo, em <strong>Público</strong> clique em <strong>Publicar app</strong> (status \"Em produção\"). Em modo de teste o Google corta o acesso a cada 7 dias."
+msgstr ""
+
+#. translators: 1: link, 2: URI de redirecionamento
+#: src/Admin/SettingsPage.php:734
+#, php-format
+msgid "Em %1$s, clique em <strong>Criar cliente</strong>, tipo <strong>Aplicativo da Web</strong>, e em \"URIs de redirecionamento autorizados\" adicione: %2$s"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:735
+msgid "Copie o <strong>ID do cliente</strong> e a <strong>Chave secreta do cliente</strong> para os campos Client ID e Client secret acima e clique em <strong>Salvar alterações</strong>."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:736
+msgid "Clique em <strong>Conectar com o Google</strong>, escolha a conta que vai enviar e permita \"Enviar e-mail em seu nome\". Se aparecer \"O Google não verificou este app\", clique em Avançado → Acessar: o app é seu, e a verificação só é exigida para apps públicos."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:738
+msgid "Limites do Gmail: cerca de 500 destinatários por dia na conta gratuita e 2.000 no Workspace. Para volume maior, use um serviço de envio (Amazon SES, SendGrid, Brevo…)."
+msgstr ""
+
+#. translators: %s: link
+#: src/Admin/SettingsPage.php:747
+#, php-format
+msgid "Acesse %s → <strong>Registros de aplicativo</strong> → <strong>Novo registro</strong>."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:748
+msgid "Dê um nome (ex.: \"E-mails do site\"). Em <strong>Tipos de conta</strong>, escolha \"Contas em qualquer diretório organizacional e contas pessoais da Microsoft\" (serve para Microsoft 365 e Outlook.com) ou \"Somente este diretório\" (só a sua empresa)."
+msgstr ""
+
+#. translators: %s: URI de redirecionamento
+#: src/Admin/SettingsPage.php:750
+#, php-format
+msgid "Em <strong>URI de redirecionamento</strong>, plataforma <strong>Web</strong>, cole: %s e clique em Registrar."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:751
+msgid "Na página do app, copie o <strong>ID do aplicativo (cliente)</strong> para o campo Client ID. Se escolheu \"Somente este diretório\", copie também o <strong>ID do diretório (locatário)</strong> para o campo Tenant."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:752
+msgid "Em <strong>Certificados e segredos</strong> → <strong>Novo segredo do cliente</strong>, copie o <strong>Valor</strong> (não o \"ID do segredo\") para o campo Client secret. Anote a validade: quando vencer, crie outro e atualize aqui."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:753
+msgid "Em <strong>Permissões de API</strong> → Adicionar → Microsoft Graph → <strong>Permissões delegadas</strong>, marque <code>Mail.Send</code>, <code>offline_access</code>, <code>User.Read</code>, <code>openid</code> e <code>email</code>. Em contas corporativas, um administrador pode precisar clicar em \"Conceder consentimento do administrador\"."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:754
+msgid "Clique em <strong>Salvar alterações</strong> aqui e depois em <strong>Conectar com a Microsoft</strong>, entrando com a caixa que vai enviar."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:756
+msgid "Limite do Microsoft 365: 10.000 destinatários por dia por caixa. A caixa precisa ter licença do Exchange Online."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:762
+msgid "Como criar o app (uma vez só, uns 10 minutos)"
+msgstr ""
+
+#. translators: %s: link
+#: src/Admin/SettingsPage.php:775
+#, php-format
+msgid "No %s, verifique o domínio do remetente em Identidades (registros DKIM no DNS)."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:776
+msgid "Contas novas ficam no <strong>sandbox</strong>: só enviam para endereços verificados. Peça o acesso de produção em \"Get set up\" / \"Request production access\"."
+msgstr ""
+
+#. translators: %s: link
+#: src/Admin/SettingsPage.php:778
+#, php-format
+msgid "No %s, crie um usuário com permissão <code>ses:SendEmail</code> e <code>ses:SendRawEmail</code> (e <code>ses:GetAccount</code> para o botão Testar conexão) e gere uma chave de acesso em Credenciais de segurança."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:779
+msgid "Escolha abaixo a mesma região em que o domínio foi verificado."
+msgstr ""
+
+#. translators: %s: link
+#: src/Admin/SettingsPage.php:783
+#, php-format
+msgid "Em %s, autentique o domínio do remetente (registros CNAME no DNS)."
+msgstr ""
+
+#. translators: %s: link
+#: src/Admin/SettingsPage.php:785
+#, php-format
+msgid "Em %s, crie uma chave \"Restricted Access\" com <strong>Mail Send</strong> em Full Access e cole acima (ela só aparece uma vez)."
+msgstr ""
+
+#. translators: %s: link
+#: src/Admin/SettingsPage.php:789
+#, php-format
+msgid "Em %s, adicione e verifique o domínio de envio (recomendado um subdomínio, ex.: mg.seudominio.com.br)."
+msgstr ""
+
+#. translators: %s: link
+#: src/Admin/SettingsPage.php:791
+#, php-format
+msgid "Em %s, copie a <strong>Private API key</strong> (ou crie uma \"Sending key\" do domínio) e cole acima."
+msgstr ""
+
+#. translators: %s: link
+#: src/Admin/SettingsPage.php:795
+#, php-format
+msgid "Em %s, autentique o domínio do remetente."
+msgstr ""
+
+#. translators: %s: link
+#: src/Admin/SettingsPage.php:797
+#, php-format
+msgid "Em %s, gere uma chave de API (v3) e cole acima. Não confunda com a chave SMTP."
+msgstr ""
+
+#. translators: %s: link
+#: src/Admin/SettingsPage.php:801
+#, php-format
+msgid "Em %s, adicione o domínio (ou o endereço) do remetente e publique os registros DKIM e Return-Path."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:802
+msgid "No servidor do Postmark, abra a aba <strong>API Tokens</strong> e copie o <strong>Server API token</strong> para o campo acima."
+msgstr ""
+
+#. translators: %s: link
+#: src/Admin/SettingsPage.php:806
+#, php-format
+msgid "Em %s, adicione e verifique o domínio do remetente."
+msgstr ""
+
+#. translators: %s: link
+#: src/Admin/SettingsPage.php:808
+#, php-format
+msgid "Em %s, crie uma chave (permissão \"Sending access\" basta) e cole acima."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:818
+msgid "O \"E-mail do remetente\" (aba Geral) precisa ser de um domínio verificado no provedor, senão a API recusa o envio."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:827
+msgid "Configuração atual"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:834
+msgid "Salve as alterações das outras abas antes de testar."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:838
+msgid "Enviar para"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:841
+msgid "Mensagem em HTML"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:846
+msgid "Enviar pela"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:849
+msgid "Conta usada no teste"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:850
+msgid "Automático (principal; backup se falhar)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:851
+msgid "Só a conta principal"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:852
+msgid "Só a conta de backup"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:860
+msgid "Enviar e-mail de teste"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:874
+msgid "Confere no DNS se o domínio do remetente está preparado para entregar na caixa de entrada: SPF (quais servidores podem enviar), DKIM (assinatura das mensagens) e DMARC (o que fazer com quem falha). Verifica cada conta ativa: o domínio do remetente dela contra o servidor SMTP dela."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:875
+msgid "É uma checagem da configuração publicada no DNS, não da entrega: para confirmar de fato, envie um teste para uma caixa do Gmail e veja \"Mostrar original\" (SPF, DKIM e DMARC devem aparecer como PASS). As consultas usam DNS-over-HTTPS público (Cloudflare) e só enviam nomes de domínio."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:879
+msgid "Seletor DKIM"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:881
+msgid "opcional — ex.: default, mail, selector1"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:882
+msgid "Em branco, procura pelos seletores mais comuns. Para saber o seu, abra um e-mail enviado pelo site e veja o \"s=\" no cabeçalho DKIM-Signature."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:888
+msgid "Verificar domínio"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:890
+#: src/Admin/SettingsPage.php:905
+msgid "Limpar resultado"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:909
+msgid "Salvar alterações"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:912
+msgid "Erro"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:916
+msgid "O que verificar"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:920
+msgid "Registro da conexão (debug)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:921
+msgid "Senhas, chaves e tokens não aparecem. Pode copiar e mandar para o suporte do provedor."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:933
+msgid "Configuração pelo wp-config.php"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:934
+msgid "Qualquer opção pode ser fixada por uma constante no wp-config.php (antes da linha \"That's all, stop editing!\"). A constante tem prioridade sobre o painel e o campo aparece travado. Útil para manter a senha fora do banco e para servidores com vários sites."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:962
+msgid "Constante"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:962
+#: src/Admin/SettingsPage.php:1040
+msgid "Opção"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:970
+msgid "definida"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:980
+#: src/Admin/SettingsPage.php:990
+msgid "Esvaziar o log"
+msgstr ""
+
+#. translators: %s: quantidade de registros
+#: src/Admin/SettingsPage.php:984
+#, php-format
+msgid "O log tem %s registro(s). Esta ação apaga todos e não pode ser desfeita."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:987
+msgid "Apagar todos os registros do log?"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:993
+msgid "Linha de comando (WP-CLI)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1014
+msgid "Importar do WP Mail SMTP"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1016
+msgid "Voltar à configuração de antes da importação? O que foi alterado depois dela será perdido."
+msgstr ""
+
+#. translators: 1: data da importação, 2: dias
+#: src/Admin/SettingsPage.php:1023
+#, php-format
+msgid "Configuração importada em %1$s. A anterior fica guardada por %2$d dias."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1028
+msgid "Desfazer importação"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1037
+msgid "Copia a conta de envio e o remetente para o XS Mail. O WP Mail SMTP não é alterado, e o log dele não é importado."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1041
+msgid "No WP Mail SMTP"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1042
+msgid "Conta principal hoje"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1043
+msgid "Backup hoje"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1071
+msgid "Importar e substituir a conta escolhida? Dá para desfazer depois."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1074
+msgid "Importar para:"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1079
+msgid "Importar"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1088
+msgid "(definida)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1091
+msgid "sim"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1091
+#: src/Admin/SettingsPage.php:1163
+msgid "não"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1111
+msgid "Importação desfeita: a configuração anterior voltou."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1114
+msgid "Não há importação para desfazer."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1118
+msgid "Não há configuração do WP Mail SMTP neste site."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1124
+msgid "Configuração importada. Confira os campos e use \"Testar conexão\"."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1125
+msgid "Remetente importado."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1127
+msgid "O WP Mail SMTP continua ativo: desative-o para os dois plugins não disputarem o envio."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1144
+msgid "Log esvaziado."
+msgstr ""
+
+#. translators: 1: usuário, 2: situação da senha
+#: src/Admin/SettingsPage.php:1162
+#, php-format
+msgid "%1$s (senha %2$s)"
+msgstr ""
+
+#. translators: 1: usuário, 2: situação da senha
+#: src/Admin/SettingsPage.php:1162
+msgid "salva"
+msgstr ""
+
+#. translators: 1: usuário, 2: situação da senha
+#: src/Admin/SettingsPage.php:1162
+msgid "vazia"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1165
+msgid "Conta ativada, mas incompleta — usando mail() do PHP"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1165
+msgid "mail() do PHP (conta principal desativada)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1169
+msgid "desativado"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1171
+msgid "forçado"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1179
+msgid "Nenhuma"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1188
+msgid "Ativar SMTP"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1191
+msgid "Criptografia (none, ssl, tls)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1192
+msgid "TLS automático"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1198
+msgid "Forçar e-mail do remetente"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1199
+msgid "Forçar nome do remetente"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1200
+msgid "Return-Path = remetente"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1201
+msgid "Registrar e-mails"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1202
+msgid "Guardar o conteúdo"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1203
+msgid "Retenção do log (dias)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1204
+msgid "Alerta por e-mail"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1205
+msgid "Destinatários dos alertas"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1206
+msgid "Webhook dos alertas"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1207
+msgid "Intervalo entre alertas (minutos)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1208
+msgid "Alertar quando o backup assumir"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1209
+msgid "Backup: ativar"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1210
+msgid "Backup: servidor (host)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1211
+msgid "Backup: porta"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1212
+msgid "Backup: criptografia (none, ssl, tls)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1213
+msgid "Backup: TLS automático"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1214
+msgid "Backup: autenticação"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1215
+msgid "Backup: usuário"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1216
+msgid "Backup: senha"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1217
+msgid "Backup: e-mail do remetente"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1218
+msgid "Backup: nome do remetente"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1228
+msgid "Provedor (smtp, gmail, outlook, zoho, ses, sendgrid, mailgun, brevo, postmark, resend)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1229
+msgid "Método do Gmail/Outlook (oauth, smtp) ou tipo de conta Zoho (pro, personal)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1230
+msgid "Região (SES: us-east-1…; Mailgun: us, eu; Zoho: com, eu…)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1231
+msgid "Access key ID (Amazon SES)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1232
+msgid "Chave/token da API"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1233
+msgid "Domínio de envio (Mailgun)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1234
+msgid "OAuth: Client ID"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1235
+msgid "OAuth: Client secret"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1236
+msgid "OAuth: tenant da Microsoft"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1239
+msgid "Backup:"
+msgstr ""
+
+#. translators: %s: nome da constante
+#: src/Admin/SettingsPage.php:1257
+#, php-format
+msgid "definido no wp-config.php (%s)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1333
+msgid "•••••••• (salvo — deixe vazio para manter)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1339
+msgid "Apagar o valor salvo"
+msgstr ""
+
+#. translators: %s: nome da constante
+#: src/Admin/SettingsPage.php:1346
+#, php-format
+msgid "Guardado criptografado no banco com as chaves do wp-config.php (AUTH_KEY/AUTH_SALT). Se as chaves forem trocadas, digite de novo. Para não guardar no banco, use a constante %s."
+msgstr ""
+
+#: src/Alerts.php:168
+msgid "(alerta de teste)"
+msgstr ""
+
+#: src/Alerts.php:169
+msgid "Este é um alerta de teste do XS Mail. Se você recebeu, os alertas estão funcionando."
+msgstr ""
+
+#. translators: 1: erro do SMTP, 2: erro do mail()
+#: src/Alerts.php:235
+#, php-format
+msgid "SMTP: %1$s | mail(): %2$s"
+msgstr ""
+
+#. translators: %d: código HTTP
+#: src/Alerts.php:264
+#, php-format
+msgid "HTTP %d"
+msgstr ""
+
+#. translators: %s: nome do site
+#: src/Alerts.php:279
+#, php-format
+msgid "[%s] Alerta de teste do XS Mail"
+msgstr ""
+
+#. translators: 1: nome do site, 2: quantidade
+#: src/Alerts.php:282
+#, php-format
+msgid "[%1$s] %2$d e-mail não foi enviado"
+msgid_plural "[%1$s] %2$d e-mails não foram enviados"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: nome do site
+#: src/Alerts.php:285
+#, php-format
+msgid "[%s] A conta SMTP principal falhou; o backup assumiu"
+msgstr ""
+
+#. translators: 1: quantidade, 2: data
+#: src/Alerts.php:292
+#, php-format
+msgid "%1$d ocorrência desde %2$s."
+msgid_plural "%1$d ocorrências desde %2$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: quantidade
+#: src/Alerts.php:298
+#, php-format
+msgid "Mostrando as últimas %d."
+msgstr ""
+
+#: src/Alerts.php:304
+msgid "NÃO ENVIADO"
+msgstr ""
+
+#: src/Alerts.php:305
+msgid "ENVIADO PELO BACKUP"
+msgstr ""
+
+#: src/Alerts.php:306
+msgid "TESTE"
+msgstr ""
+
+#: src/Alerts.php:310
+msgid "Assunto:"
+msgstr ""
+
+#: src/Alerts.php:321
+msgid "Erro da conta principal:"
+msgstr ""
+
+#: src/Alerts.php:327
+msgid "Log de e-mails:"
+msgstr ""
+
+#. translators: %d: minutos
+#: src/Alerts.php:329
+#, php-format
+msgid "Você recebe no máximo um alerta a cada %d minutos. Configure em E-mails → Configurações → Geral."
+msgstr ""
+
+#: src/DnsCheck.php:79
+msgid "Contas principal e de backup"
+msgstr ""
+
+#: src/DnsCheck.php:103
+msgid "Nenhum registro SPF"
+msgstr ""
+
+#: src/DnsCheck.php:104
+msgid "Sem SPF, os provedores não sabem quais servidores podem enviar pelo domínio e tendem a mandar para o spam."
+msgstr ""
+
+#. translators: %s: domínio
+#: src/DnsCheck.php:107
+#, php-format
+msgid "Crie um registro TXT em %s com o SPF indicado pelo seu provedor de e-mail, por exemplo: v=spf1 include:_spf.provedor.com -all"
+msgstr ""
+
+#: src/DnsCheck.php:111
+msgid "Mais de um registro SPF"
+msgstr ""
+
+#: src/DnsCheck.php:112
+msgid "O domínio só pode ter um registro SPF; com dois ou mais, o resultado é \"permerror\" e o SPF é ignorado."
+msgstr ""
+
+#: src/DnsCheck.php:114
+msgid "Junte os mecanismos (include, ip4…) num único registro \"v=spf1 … -all\" e apague os outros."
+msgstr ""
+
+#. translators: %d: número de consultas
+#: src/DnsCheck.php:130
+#, php-format
+msgid "O SPF faz %d consultas DNS; o limite é 10. Acima disso o resultado é \"permerror\"."
+msgstr ""
+
+#: src/DnsCheck.php:131
+msgid "Reduza os include/a/mx (remova serviços que não usa mais ou troque por ip4/ip6)."
+msgstr ""
+
+#. translators: %s: provedor
+#: src/DnsCheck.php:138
+#, php-format
+msgid "O %s envia com o próprio domínio de retorno (Return-Path) e cuida do SPF nele: o que vale aqui é o DKIM do domínio, configurado no painel do provedor."
+msgstr ""
+
+#. translators: %s: include do SPF
+#: src/DnsCheck.php:141
+#, php-format
+msgid "O SPF inclui %s, do provedor da API."
+msgstr ""
+
+#. translators: 1: include do SPF, 2: provedor
+#: src/DnsCheck.php:145
+#, php-format
+msgid "O SPF não tem %1$s (%2$s)."
+msgstr ""
+
+#: src/DnsCheck.php:146
+msgid "Alguns provedores de API usam um domínio próprio de retorno e não precisam do include; confira as instruções de autenticação de domínio no painel do provedor. O DKIM do provedor é o que mais pesa."
+msgstr ""
+
+#: src/DnsCheck.php:149
+msgid "Conta principal desativada: não há servidor para comparar com o SPF."
+msgstr ""
+
+#. translators: %s: servidor SMTP
+#: src/DnsCheck.php:153
+#, php-format
+msgid "Não foi possível descobrir o IP de %s para comparar com o SPF."
+msgstr ""
+
+#. translators: 1: servidor SMTP, 2: IPs
+#: src/DnsCheck.php:156
+#, php-format
+msgid "O servidor %1$s (%2$s) está autorizado pelo SPF."
+msgstr ""
+
+#. translators: 1: servidor SMTP, 2: IPs
+#: src/DnsCheck.php:160
+#, php-format
+msgid "O IP do servidor %1$s (%2$s) não aparece no SPF."
+msgstr ""
+
+#: src/DnsCheck.php:161
+msgid "Inclua no SPF o \"include:\" indicado pelo provedor do SMTP. Alguns provedores recebem por um servidor e enviam por outros: se o include do provedor já estiver lá, pode estar tudo certo."
+msgstr ""
+
+#: src/DnsCheck.php:166
+msgid "O SPF termina em \"+all\": qualquer servidor do mundo pode enviar pelo domínio."
+msgstr ""
+
+#: src/DnsCheck.php:167
+msgid "Troque \"+all\" por \"~all\" ou \"-all\"."
+msgstr ""
+
+#: src/DnsCheck.php:170
+msgid "O SPF termina em \"?all\" (neutro): não protege contra falsificação."
+msgstr ""
+
+#: src/DnsCheck.php:171
+msgid "Use \"~all\" (suave) ou \"-all\" (rígido)."
+msgstr ""
+
+#: src/DnsCheck.php:174
+msgid "O SPF não termina com \"all\"."
+msgstr ""
+
+#: src/DnsCheck.php:175
+msgid "Termine o registro com \"~all\" ou \"-all\"."
+msgstr ""
+
+#: src/DnsCheck.php:178
+msgid "SPF configurado"
+msgstr ""
+
+#: src/DnsCheck.php:178
+msgid "SPF com problemas"
+msgstr ""
+
+#: src/DnsCheck.php:356
+msgid "DKIM não encontrado"
+msgstr ""
+
+#. translators: %s: nome DNS consultado
+#: src/DnsCheck.php:358
+#, php-format
+msgid "Não há chave DKIM em %s."
+msgstr ""
+
+#: src/DnsCheck.php:360
+msgid "Ative o DKIM no painel do provedor de e-mail e publique o registro TXT/CNAME que ele indicar."
+msgstr ""
+
+#: src/DnsCheck.php:364
+msgid "DKIM não encontrado nos seletores comuns"
+msgstr ""
+
+#: src/DnsCheck.php:365
+msgid "O DKIM usa um \"seletor\" escolhido pelo provedor, e não dá para listar todos pelo DNS. Pode estar configurado com um seletor diferente."
+msgstr ""
+
+#: src/DnsCheck.php:367
+msgid "Abra um e-mail enviado pelo site, veja o cabeçalho \"DKIM-Signature\" e copie o valor de \"s=\" no campo Seletor DKIM. Se não houver DKIM-Signature, ative o DKIM no provedor."
+msgstr ""
+
+#. translators: %s: seletor
+#: src/DnsCheck.php:377
+#, php-format
+msgid "Seletor \"%s\": chave revogada (p= vazio)."
+msgstr ""
+
+#. translators: 1: seletor, 2: tamanho da chave
+#: src/DnsCheck.php:382
+#, php-format
+msgid "Seletor \"%1$s\": chave de %2$d bits."
+msgstr ""
+
+#. translators: 1: seletor, 2: tamanho da chave
+#: src/DnsCheck.php:382
+#, php-format
+msgid "Seletor \"%s\": chave publicada."
+msgstr ""
+
+#: src/DnsCheck.php:387
+msgid "Gere uma chave nova (2048 bits) no provedor e publique o registro atualizado."
+msgstr ""
+
+#: src/DnsCheck.php:389
+msgid "DKIM publicado"
+msgstr ""
+
+#: src/DnsCheck.php:389
+msgid "DKIM com problemas"
+msgstr ""
+
+#: src/DnsCheck.php:421
+msgid "Nenhum registro DMARC"
+msgstr ""
+
+#: src/DnsCheck.php:422
+msgid "Desde 2024 o Gmail e o Yahoo exigem DMARC de quem envia em volume, e sem ele o domínio fica mais fácil de falsificar."
+msgstr ""
+
+#. translators: %s: domínio
+#: src/DnsCheck.php:425
+#, php-format
+msgid "Crie um registro TXT em _dmarc.%s começando por monitoramento: v=DMARC1; p=none; rua=mailto:dmarc@%s"
+msgstr ""
+
+#: src/DnsCheck.php:426
+msgid "Depois de algumas semanas sem falhas nos relatórios, endureça para p=quarantine e, por fim, p=reject."
+msgstr ""
+
+#. translators: %s: domínio
+#: src/DnsCheck.php:438
+#, php-format
+msgid "Herdado do domínio principal %s."
+msgstr ""
+
+#: src/DnsCheck.php:442
+msgid "Política \"reject\": e-mails que falham no SPF e no DKIM são recusados."
+msgstr ""
+
+#: src/DnsCheck.php:445
+msgid "Política \"quarantine\": e-mails que falham vão para o spam."
+msgstr ""
+
+#: src/DnsCheck.php:449
+msgid "Política \"none\": só monitora, não protege contra falsificação."
+msgstr ""
+
+#: src/DnsCheck.php:450
+msgid "Quando os relatórios mostrarem que tudo passa, troque para p=quarantine e depois p=reject."
+msgstr ""
+
+#: src/DnsCheck.php:454
+msgid "O registro não tem uma política \"p=\" válida."
+msgstr ""
+
+#: src/DnsCheck.php:455
+msgid "Corrija o registro para conter p=none, p=quarantine ou p=reject."
+msgstr ""
+
+#. translators: %d: percentual
+#: src/DnsCheck.php:459
+#, php-format
+msgid "A política vale só para %d%% das mensagens (pct)."
+msgstr ""
+
+#: src/DnsCheck.php:463
+msgid "Sem \"rua=\": você não recebe os relatórios de quem falha."
+msgstr ""
+
+#: src/DnsCheck.php:464
+msgid "Adicione rua=mailto:um-endereco@seu-dominio para receber os relatórios diários."
+msgstr ""
+
+#: src/DnsCheck.php:467
+msgid "DMARC configurado"
+msgstr ""
+
+#: src/DnsCheck.php:467
+msgid "DMARC com ressalvas"
+msgstr ""
+
+#: src/Import/WpMailSmtp.php:130
+msgid "O WP Mail SMTP estava no mailer padrão (mail() do PHP), sem conta de envio: só o remetente será importado."
+msgstr ""
+
+#. translators: %s: serviço usado no WP Mail SMTP
+#: src/Import/WpMailSmtp.php:132
+#, php-format
+msgid "O XS Mail não tem o serviço \"%s\": só o remetente será importado. Se ele oferecer SMTP, configure em \"Outro SMTP\"."
+msgstr ""
+
+#: src/Import/WpMailSmtp.php:160
+msgid "O Mailjet será usado pelo SMTP dele, com a mesma chave e a mesma chave secreta."
+msgstr ""
+
+#: src/Import/WpMailSmtp.php:168
+msgid "A opção \"não enviar e-mails\" do WP Mail SMTP está ligada e não existe no XS Mail: depois de importar, o site passa a enviar."
+msgstr ""
+
+#. translators: %s: lista de constantes
+#: src/Import/WpMailSmtp.php:174
+#, php-format
+msgid "Campos fixados no wp-config.php não mudam: %s."
+msgstr ""
+
+#: src/Import/WpMailSmtp.php:249
+msgid "A senha está criptografada e não pôde ser lida (a chave do WP Mail SMTP não está neste site). Digite a senha na conta depois de importar."
+msgstr ""
+
+#: src/Import/WpMailSmtp.php:271
+msgid "Não há Client ID salvo (configuração em um clique do WP Mail SMTP, por exemplo). Crie o app OAuth ou use uma senha de app na conta."
+msgstr ""
+
+#. translators: %s: endereço de redirecionamento
+#: src/Import/WpMailSmtp.php:274
+#, php-format
+msgid "A autorização da conta não pode ser copiada. Depois de importar, acrescente %s às URIs de redirecionamento do app e clique em \"Conectar\"."
+msgstr ""
+
+#: src/Import/WpMailSmtp.php:288
+msgid "No WP Mail SMTP o Zoho usa OAuth; no XS Mail, SMTP. Depois de importar, confira o usuário e o tipo de conta e digite a senha (ou senha de app) do Zoho."
+msgstr ""
+
+#. translators: %s: message stream
+#: src/Import/WpMailSmtp.php:302
+#, php-format
+msgid "O Message Stream \"%s\" não é importado: defina pelo filtro xs_mail_postmark_stream."
+msgstr ""
+
+#: src/Logger.php:138
+msgid "O envio foi interrompido antes de terminar."
+msgstr ""
+
+#: src/MailCatcher.php:60
+msgid "Envio por API sem conta configurada."
+msgstr ""
+
+#. translators: %s: provedor
+#: src/MailCatcher.php:69
+#, php-format
+msgid "Enviando pela API: %s"
+msgstr ""
+
+#: src/MailCatcher.php:148
+msgid "A conta principal falhou. Tentando pela conta de backup…"
+msgstr ""
+
+#. translators: 1: erro da principal, 2: erro do backup
+#: src/MailCatcher.php:153
+#, php-format
+msgid "Principal: %1$s | Backup: %2$s"
+msgstr ""
+
+#: src/OAuth.php:109
+#: src/Transport/Gmail.php:38
+msgid "A conta Google não está conectada. Clique em \"Conectar com o Google\" na configuração."
+msgstr ""
+
+#: src/OAuth.php:110
+#: src/Transport/Microsoft.php:71
+msgid "A conta Microsoft não está conectada. Clique em \"Conectar com a Microsoft\" na configuração."
+msgstr ""
+
+#. translators: %s: erro do provedor
+#: src/OAuth.php:129
+#, php-format
+msgid "Não foi possível renovar o acesso OAuth (%s). Conecte a conta de novo."
+msgstr ""
+
+#: src/OAuth.php:145
+msgid "Escolha Gmail ou Outlook com o método OAuth e salve antes de conectar."
+msgstr ""
+
+#: src/OAuth.php:148
+msgid "Preencha o Client ID e o Client secret e salve antes de conectar."
+msgstr ""
+
+#: src/OAuth.php:186
+msgid "Pedido de conexão expirado ou inválido. Clique em \"Conectar\" de novo."
+msgstr ""
+
+#. translators: %s: erro do provedor
+#: src/OAuth.php:194
+#, php-format
+msgid "O provedor recusou a conexão: %s"
+msgstr ""
+
+#: src/OAuth.php:206
+msgid "o provedor não devolveu o refresh token"
+msgstr ""
+
+#. translators: %s: erro do provedor
+#: src/OAuth.php:208
+#, php-format
+msgid "Não foi possível concluir a conexão: %s"
+msgstr ""
+
+#. translators: %s: conta conectada
+#: src/OAuth.php:219
+#, php-format
+msgid "Conta conectada: %s. Envie um e-mail de teste para confirmar."
+msgstr ""
+
+#: src/OAuth.php:238
+msgid "Conta desconectada."
+msgstr ""
+
+#: src/OAuth.php:270
+msgid "resposta sem access token"
+msgstr ""
+
+#: src/Providers.php:91
+msgid "Outro SMTP"
+msgstr ""
+
+#: src/Providers.php:92
+msgid "Qualquer servidor SMTP: hospedagem, provedor do domínio, servidor próprio."
+msgstr ""
+
+#: src/Providers.php:94
+msgid "Conexão segura com a conta Google (OAuth) ou senha de app."
+msgstr ""
+
+#: src/Providers.php:96
+msgid "Conexão segura com a conta Microsoft (OAuth) ou SMTP."
+msgstr ""
+
+#: src/Providers.php:98
+msgid "SMTP do Zoho com o servidor da sua região."
+msgstr ""
+
+#: src/Providers.php:100
+msgid "API da AWS. Barato para volume alto."
+msgstr ""
+
+#: src/Providers.php:102
+msgid "API do Twilio SendGrid."
+msgstr ""
+
+#: src/Providers.php:104
+msgid "API do Mailgun (EUA ou Europa)."
+msgstr ""
+
+#: src/Providers.php:106
+msgid "API do Brevo (antigo Sendinblue)."
+msgstr ""
+
+#: src/Providers.php:108
+msgid "API do Postmark, focada em e-mail transacional."
+msgstr ""
+
+#: src/Providers.php:110
+msgid "API do Resend."
+msgstr ""
+
+#: src/Rest/Controller.php:82
+msgid "Nenhum canal de alerta ativo. Marque o alerta por e-mail ou informe um webhook e salve."
+msgstr ""
+
+#: src/Rest/Controller.php:87
+msgid "E-mail"
+msgstr ""
+
+#: src/Rest/Controller.php:87
+msgid "Webhook"
+msgstr ""
+
+#: src/Rest/Controller.php:94
+msgid "enviado pela função mail() do PHP (as contas SMTP falharam)"
+msgstr ""
+
+#: src/Rest/Controller.php:94
+msgid "enviado"
+msgstr ""
+
+#: src/Rest/Controller.php:143
+msgid "Informe um e-mail válido."
+msgstr ""
+
+#. translators: %d: número da tentativa
+#: src/Retry.php:64
+#, php-format
+msgid "A conexão caiu. Tentando de novo (tentativa %d)…"
+msgstr ""
+
+#. translators: 1: provedor, 2: conta conectada
+#: src/Settings.php:269
+#, php-format
+msgid "%1$s (OAuth) %2$s"
+msgstr ""
+
+#. translators: %s: provedor
+#: src/Settings.php:273
+#, php-format
+msgid "%s (API)"
+msgstr ""
+
+#. translators: %s: provedor
+#: src/Settings.php:282
+#, php-format
+msgid "API %s"
+msgstr ""
+
+#: src/Tester.php:37
+msgid "A conta de backup não está ativada."
+msgstr ""
+
+#: src/Tester.php:47
+msgid "Transporte: função mail() do PHP (conta principal desativada). Não há conversa SMTP para mostrar."
+msgstr ""
+
+#. translators: %s: nome do site
+#: src/Tester.php:65
+#, php-format
+msgid "[%s] E-mail de teste do XS Mail"
+msgstr ""
+
+#. translators: %s: destinatário
+#: src/Tester.php:90
+#, php-format
+msgid "E-mail de teste enviado para %s. Confira a caixa de entrada (e o spam)."
+msgstr ""
+
+#: src/Tester.php:91
+msgid "Enviado pela conta de backup."
+msgstr ""
+
+#: src/Tester.php:92
+msgid "O envio falhou. Veja o erro e o registro da conexão abaixo."
+msgstr ""
+
+#: src/Tester.php:131
+msgid "Informe o servidor (host)."
+msgstr ""
+
+#: src/Tester.php:134
+msgid "Não foi possível conectar ao servidor."
+msgstr ""
+
+#: src/Tester.php:137
+msgid "O servidor recusou o EHLO."
+msgstr ""
+
+#: src/Tester.php:143
+msgid "Falha ao iniciar o TLS (STARTTLS)."
+msgstr ""
+
+#: src/Tester.php:149
+msgid "Usuário ou senha recusados pelo servidor."
+msgstr ""
+
+#: src/Tester.php:171
+msgid "Conexão e autenticação funcionando."
+msgstr ""
+
+#: src/Tester.php:171
+msgid "Conexão funcionando."
+msgstr ""
+
+#: src/Tester.php:172
+msgid "A conexão falhou. Veja o erro e o registro abaixo."
+msgstr ""
+
+#: src/Tester.php:195
+msgid "Transporte indisponível."
+msgstr ""
+
+#: src/Tester.php:200
+msgid "Salve as alterações e conecte a conta antes de testar."
+msgstr ""
+
+#: src/Tester.php:227
+msgid "A verificação falhou. Veja o erro abaixo."
+msgstr ""
+
+#: src/Tester.php:292
+#: src/Tester.php:320
+msgid "O servidor recusou usuário/senha. Confira as credenciais; no Gmail e no Microsoft 365 é preciso uma \"senha de app\" (ou OAuth), não a senha normal da conta."
+msgstr ""
+
+#: src/Tester.php:294
+msgid "Não foi possível abrir a conexão. Confira host e porta; muitas hospedagens bloqueiam as portas 25, 465 e 587 para fora — pergunte ao provedor ou use a porta alternativa (ex.: 2525)."
+msgstr ""
+
+#: src/Tester.php:296
+msgid "A conexão expirou. Geralmente é firewall da hospedagem bloqueando a porta ou porta/criptografia trocadas (465 usa SSL; 587 usa TLS)."
+msgstr ""
+
+#: src/Tester.php:298
+msgid "Problema de TLS/certificado. Confira se o host é o mesmo nome do certificado do servidor e se a criptografia combina com a porta (465 = SSL, 587 = TLS)."
+msgstr ""
+
+#: src/Tester.php:300
+msgid "O nome do servidor SMTP não foi encontrado (DNS). Confira se o host foi digitado certo."
+msgstr ""
+
+#: src/Tester.php:302
+msgid "O servidor recusou o remetente. Use no campo \"E-mail do remetente\" um endereço do mesmo domínio/conta autenticada e marque \"Forçar\"."
+msgstr ""
+
+#: src/Tester.php:304
+msgid "Endereço inválido no remetente ou no destinatário. Se o site roda em localhost ou num domínio sem ponto, preencha o \"E-mail do remetente\" na aba Geral."
+msgstr ""
+
+#: src/Tester.php:306
+msgid "A API recusou a chave. Confira se copiou a chave inteira, sem espaços, e se ela tem permissão de envio. No Amazon SES, confira também o Access key ID e a região."
+msgstr ""
+
+#: src/Tester.php:308
+msgid "O provedor não reconhece o remetente. Verifique o domínio (ou o endereço) do \"E-mail do remetente\" no painel do provedor. No Amazon SES em sandbox, o destinatário também precisa ser verificado."
+msgstr ""
+
+#: src/Tester.php:310
+msgid "A conexão OAuth expirou ou foi revogada. Clique em \"Conectar\" de novo na configuração da conta. No Google, apps em modo \"Teste\" perdem o acesso em 7 dias: publique o app (Em produção)."
+msgstr ""
+
+#: src/Tester.php:312
+msgid "A função mail() do PHP não está disponível neste servidor. Ative o envio na aba Conta principal."
+msgstr ""
+
+#: src/Tester.php:323
+msgid "A autenticação está ligada, mas não há senha salva."
+msgstr ""
+
+#: src/Tester.php:335
+msgid "função mail() do PHP"
+msgstr ""
+
+#: src/Tester.php:339
+msgid "Funcionou!"
+msgstr ""
+
+#. translators: %s: nome do site
+#: src/Tester.php:341
+#, php-format
+msgid "Este é um e-mail de teste enviado pelo XS Mail no site %s."
+msgstr ""
+
+#: src/Tester.php:342
+msgid "Transporte:"
+msgstr ""
+
+#: src/Tester.php:342
+msgid "Enviado em:"
+msgstr ""
+
+#. translators: %s: nome do site
+#: src/Tester.php:350
+#, php-format
+msgid ""
+"Funcionou!\n"
+"\n"
+"Este é um e-mail de teste enviado pelo XS Mail no site %s."
+msgstr ""
+
+#: src/Transport/Api.php:40
+msgid "Informe a chave da API."
+msgstr ""
+
+#. translators: %s: erro de rede
+#: src/Transport/Api.php:72
+#, php-format
+msgid "Falha de conexão com a API: %s"
+msgstr ""
+
+#. translators: 1: status HTTP, 2: mensagem do provedor
+#: src/Transport/Api.php:98
+#, php-format
+msgid "A API respondeu HTTP %1$d: %2$s"
+msgstr ""
+
+#. translators: 1: status HTTP, 2: mensagem do provedor
+#: src/Transport/Api.php:98
+msgid "sem detalhes"
+msgstr ""
+
+#. translators: %s: conta
+#: src/Transport/Brevo.php:48
+#, php-format
+msgid "Chave do Brevo válida — conta %s."
+msgstr ""
+
+#: src/Transport/Factory.php:26
+msgid "Provedor de envio desconhecido."
+msgstr ""
+
+#. translators: %s: conta Google
+#: src/Transport/Gmail.php:31
+#, php-format
+msgid "Conectado ao Google como %s. O token de acesso foi renovado com sucesso."
+msgstr ""
+
+#: src/Transport/Mailgun.php:39
+msgid "Chave recusada. Use a \"Private API key\" da conta (as chaves de envio por domínio não permitem esta verificação; com elas, teste pela aba Teste)."
+msgstr ""
+
+#. translators: 1: domínio, 2: situação
+#: src/Transport/Mailgun.php:47
+#, php-format
+msgid "Domínio %1$s no Mailgun: %2$s."
+msgstr ""
+
+#. translators: 1: domínio, 2: situação
+#: src/Transport/Mailgun.php:47
+msgid "ativo"
+msgstr ""
+
+#: src/Transport/Mailgun.php:59
+msgid "Informe o domínio de envio do Mailgun."
+msgstr ""
+
+#. translators: %s: conta Microsoft
+#: src/Transport/Microsoft.php:64
+#, php-format
+msgid "Conectado à Microsoft como %s."
+msgstr ""
+
+#. translators: %s: nome do servidor no Postmark
+#: src/Transport/Postmark.php:55
+#, php-format
+msgid "Token do Postmark válido — servidor \"%s\"."
+msgstr ""
+
+#: src/Transport/Resend.php:43
+msgid "Chave do Resend válida, restrita a envio (não lista domínios). Use a aba Teste para enviar."
+msgstr ""
+
+#. translators: %s: lista de domínios
+#: src/Transport/Resend.php:54
+#, php-format
+msgid "Chave do Resend válida. Domínios: %s."
+msgstr ""
+
+#. translators: %s: lista de domínios
+#: src/Transport/Resend.php:54
+msgid "nenhum cadastrado"
+msgstr ""
+
+#: src/Transport/SendGrid.php:69
+msgid "A chave é válida, mas não tem a permissão \"Mail Send\". Crie uma chave com acesso a Mail Send."
+msgstr ""
+
+#: src/Transport/SendGrid.php:72
+msgid "Chave do SendGrid válida, com permissão de envio (Mail Send)."
+msgstr ""
+
+#. translators: 1: região, 2: produção/sandbox, 3: enviados nas últimas 24h, 4: limite de 24h
+#: src/Transport/Ses.php:41
+#, php-format
+msgid "Conta SES em %1$s (%2$s). Enviados nas últimas 24h: %3$s de %4$s."
+msgstr ""
+
+#: src/Transport/Ses.php:43
+msgid "produção"
+msgstr ""
+
+#: src/Transport/Ses.php:43
+msgid "sandbox: só envia para endereços verificados"
+msgstr ""
+
+#: src/Transport/Ses.php:64
+msgid "Informe o Access key ID."
+msgstr ""
+
+#: assets/settings.js:265
+msgid "Copiado!"
+msgstr ""
+
+#: assets/settings.js:290
+msgid "Atenção: a senha ainda não foi salva. O site só vai usá-la depois que você salvar."
+msgstr ""
+
+#: assets/settings.js:291
+msgid "Atenção: as alterações desta conta ainda não foram salvas. O site só vai usá-las depois que você salvar."
+msgstr ""
+
+#: assets/settings.js:338
+#: assets/settings.js:456
+#: assets/settings.js:480
+msgid "Falha na requisição."
+msgstr ""
+
+#: assets/settings.js:375
+msgid "OK"
+msgstr ""
+
+#: assets/settings.js:375
+msgid "Atenção"
+msgstr ""
+
+#: assets/settings.js:375
+msgid "Problema"
+msgstr ""
+
+#: assets/settings.js:415
+msgid "Como corrigir:"
+msgstr ""
+
+#: assets/settings.js:430
+msgid "Remetente:"
+msgstr ""
+
+#: assets/settings.js:431
+msgid "Servidor SMTP:"
+msgstr ""
+
+#: assets/settings.js:431
+msgid "nenhum (mail() do PHP)"
+msgstr ""

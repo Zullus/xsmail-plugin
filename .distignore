@@ -1,0 +1,11 @@
+# Fora do pacote do plugin (wp dist-archive). Manter igual aos export-ignore do .gitattributes.
+.git
+.github
+.distignore
+.gitattributes
+.gitignore
+CONTRIBUTING.md
+README.md
+dev
+docs
+dist

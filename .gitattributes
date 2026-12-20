@@ -1,0 +1,19 @@
+# Finais de linha: LF no repositório e na cópia de trabalho.
+* text=auto eol=lf
+
+*.png  binary
+*.jpg  binary
+*.gif  binary
+*.ico  binary
+*.mo   binary
+*.zip  binary
+
+# Fora do zip gerado por "git archive" (o pacote do plugin).
+/.distignore      export-ignore
+/.gitattributes   export-ignore
+/.gitignore       export-ignore
+/.github          export-ignore
+/CONTRIBUTING.md  export-ignore
+/README.md        export-ignore
+/dev              export-ignore
+/docs             export-ignore

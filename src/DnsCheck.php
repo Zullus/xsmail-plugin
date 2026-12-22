@@ -231,15 +231,15 @@ final class DnsCheck
                 }
             } elseif ($mech === 'a' || str_starts_with($mech, 'a:') || str_starts_with($mech, 'a/')) {
                 $this->lookups++;
-                [$target, $prefix] = self::targetAndPrefix($mech, 'a', $domain);
-                if (self::anyInHosts($ips, $this->hostIps($target), $prefix)) {
+                [$target, $prefixes] = self::targetAndPrefixes($mech, 'a', $domain);
+                if (self::anyInHosts($ips, $this->hostIps($target), $prefixes)) {
                     return $pass;
                 }
             } elseif ($mech === 'mx' || str_starts_with($mech, 'mx:') || str_starts_with($mech, 'mx/')) {
                 $this->lookups++;
-                [$target, $prefix] = self::targetAndPrefix($mech, 'mx', $domain);
+                [$target, $prefixes] = self::targetAndPrefixes($mech, 'mx', $domain);
                 foreach (($this->resolver)($target, 'MX') as $mx) {
-                    if (!empty($mx['target']) && self::anyInHosts($ips, $this->hostIps((string) $mx['target']), $prefix)) {
+                    if (!empty($mx['target']) && self::anyInHosts($ips, $this->hostIps((string) $mx['target']), $prefixes)) {
                         return $pass;
                     }
                 }
@@ -257,27 +257,27 @@ final class DnsCheck
         return false;
     }
 
-    /** @return array{0: string, 1: string} alvo e prefixo CIDR ("" = exato) */
-    private static function targetAndPrefix(string $mech, string $name, string $domain): array
+    /** @return array{string, array{4: string, 6: string}} alvo e prefixos por família ("" = exato) */
+    private static function targetAndPrefixes(string $mech, string $name, string $domain): array
     {
-        $rest   = substr($mech, strlen($name));
-        $prefix = '';
-        if (preg_match('#/(\d+)#', $rest, $m)) {
-            $prefix = $m[1];
-            $rest   = (string) preg_replace('#/.*$#', '', $rest);
-        }
-        $target = str_starts_with($rest, ':') ? substr($rest, 1) : $domain;
+        // RFC 7208, 5.6: /IPv4 e //IPv6 são opcionais e independentes.
+        $rest = substr($mech, strlen($name));
+        preg_match('#(?:/(\d+))?(?://(\d+))?$#', $rest, $matches);
+        $host = explode('/', $rest, 2)[0];
+        $target = str_starts_with($host, ':') ? substr($host, 1) : $domain;
 
-        return [$target, $prefix];
+        return [$target, [4 => $matches[1] ?? '', 6 => $matches[2] ?? '']];
     }
 
     /**
      * @param list<string> $ips
      * @param list<string> $hostIps
+     * @param array{4: string, 6: string} $prefixes
      */
-    private static function anyInHosts(array $ips, array $hostIps, string $prefix): bool
+    private static function anyInHosts(array $ips, array $hostIps, array $prefixes): bool
     {
         foreach ($ips as $ip) {
+            $prefix = $prefixes[str_contains($ip, ':') ? 6 : 4];
             foreach ($hostIps as $hostIp) {
                 if (self::cidrMatch($ip, $prefix !== '' ? $hostIp . '/' . $prefix : $hostIp)) {
                     return true;

@@ -364,6 +364,27 @@ $check('DMARC: ausente = erro', $r['dmarc']['status'] === 'error');
 $r = $dns->check('sub.loja.com.br', '');
 $check('DMARC: herda do domínio principal', $r['dmarc']['status'] === 'ok');
 $check('DKIM: seletor informado e ausente = erro', $dns->check('exemplo.com.br', '', 'xyz')['dkim']['status'] === 'error');
+foreach ([
+    ['a/24', '192.0.2.42', 'ok'],
+    ['a/24', '2001:db8::2', 'warning'],
+    ['a//24', '192.0.2.42', 'warning'],
+    ['a:mail.example.org/0', '203.0.113.1', 'ok'],
+    ['a//64', '192.0.2.42', 'warning'],
+    ['a//64', '2001:db8::2', 'ok'],
+    ['mx/24//64', '2001:db8:1::1', 'warning'],
+    ['mx/24//64', '2001:db8::2', 'ok'],
+] as [$mechanism, $ip, $expected]) {
+    $dual = new XS\Mail\DnsCheck(static function (string $name, string $type) use ($mechanism): array {
+        return match ($type) {
+            'TXT' => $name === 'example.org' ? [['txt' => "v=spf1 $mechanism -all"]] : [],
+            'MX' => [['target' => 'mail.example.org']],
+            'A' => [['ip' => '192.0.2.1']],
+            'AAAA' => [['ipv6' => '2001:db8::1']],
+            default => [],
+        };
+    });
+    $check("SPF: $mechanism para $ip", $dual->check('example.org', $ip)['spf']['status'] === $expected);
+}
 $check('CIDR ip4', XS\Mail\DnsCheck::cidrMatch('203.0.113.77', '203.0.113.0/24') && !XS\Mail\DnsCheck::cidrMatch('203.0.114.1', '203.0.113.0/24'));
 $check('CIDR ip6', XS\Mail\DnsCheck::cidrMatch('2001:db8::1', '2001:db8::/32'));
 $check('domínio organizacional .com.br', XS\Mail\DnsCheck::organizationalDomain('a.b.loja.com.br') === 'loja.com.br');
